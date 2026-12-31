@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101b35">
-<title>A little New Year note for you</title>
+<title>New Year, with you.</title>
 <style>
 :root{--night:#101b35;--navy:#192b4b;--blue:#9fb4d2;--silver:#e6ebf4;--muted:#aab8ce;--line:rgba(220,231,247,.18)}
 *{box-sizing:border-box}
@@ -23,7 +23,7 @@ nav{position:sticky;top:0;z-index:10;background:rgba(16,27,53,.82);backdrop-filt
 .eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--blue)}
 h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400}
 h1{font-size:clamp(43px,8vw,82px);line-height:1.05;letter-spacing:-.045em;margin:22px 0}
-.hero p{max-width:470px;margin:0 auto;color:#bdc9da;font-size:14px}
+.hero p{max-width:470px;margin:0 auto;color:#bdc9da;font-size:15px}
 .star{color:#cbd8ec;display:inline-block;animation:twinkle 3s ease-in-out infinite}
 .star.s2{animation-delay:1.2s}.star.s3{animation-delay:2s}
 @keyframes twinkle{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
@@ -34,56 +34,46 @@ h1{font-size:clamp(43px,8vw,82px);line-height:1.05;letter-spacing:-.045em;margin
 section{padding:100px 0;border-top:1px solid var(--line)}
 .section-no{font-size:10px;letter-spacing:.22em;color:#91a6c5;text-transform:uppercase}
 h2{font-size:clamp(32px,5vw,49px);line-height:1.15;margin:13px 0 15px}
-.lead{color:#b9c6d9;max-width:560px;font-size:14px}
-.year-card{margin:35px 0 0;padding:35px 20px;border:1px solid var(--line);border-radius:18px;text-align:center;background:linear-gradient(145deg,rgba(41,62,96,.55),rgba(19,32,58,.3))}
+.year-card{margin:35px 0 0;padding:45px 20px;border:1px solid var(--line);border-radius:18px;text-align:center;background:linear-gradient(145deg,rgba(41,62,96,.55),rgba(19,32,58,.3))}
 .year{font-family:Georgia,serif;font-size:clamp(70px,14vw,120px);line-height:1;color:#eef2f8;letter-spacing:-.06em}
-.year-card p{font-family:Georgia,serif;font-style:italic;color:#b8c8df}
-.wish-output{min-height:50px;margin:22px auto 0;color:#dce5f2;font-family:Georgia,serif;font-size:18px;max-width:500px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:32px}
-.memory{min-height:190px;border:1px solid var(--line);border-radius:13px;padding:18px;background:linear-gradient(145deg,#223858,#152541);display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
-.memory:hover{transform:translateY(-4px);border-color:#91a6c5}
-.memory .symbol{font-size:25px;color:#b6c8e2}
-.memory strong{font-family:Georgia,serif;font-size:19px;font-weight:400}
-.memory small{color:#aab8ce;font-size:11px}
-.memory-detail{margin-top:15px;padding:18px;border-left:2px solid #9fb4d2;background:rgba(255,255,255,.04);color:#cbd6e6;min-height:65px;font-size:13px}
-.wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
-.wish{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:12px;padding:22px 15px;color:#d8e1ee;text-align:left;min-height:130px}
-.wish:hover{background:rgba(159,180,210,.1)}
-.wish span{display:block;color:#91a6c5;font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px}
-.wish em{font-family:Georgia,serif;font-size:17px;font-style:normal}
-.letter{margin-top:32px;padding:clamp(23px,5vw,48px);background:#e8edf5;color:#1a2a46;border-radius:4px;box-shadow:0 18px 60px rgba(0,0,0,.18);position:relative}
+.year-card p{font-family:Georgia,serif;font-style:italic;color:#b8c8df;margin-top:12px;margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.photo-card{border:1px solid var(--line);border-radius:14px;padding:12px;background:linear-gradient(145deg,rgba(34,56,88,.6),rgba(21,37,65,.45));display:flex;flex-direction:column;gap:12px;transition:.25s}
+.photo-card:hover{transform:translateY(-4px);border-color:#91a6c5}
+.photo-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:rgba(255,255,255,.05);display:block}
+.photo-caption{font-size:13px;color:#cbd6e6;line-height:1.6;margin:0;padding:0 2px 4px}
+.wishes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
+.wish{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:12px;padding:24px 18px;color:#d8e1ee;text-align:left;min-height:125px;transition:.25s}
+.wish:hover{background:rgba(159,180,210,.1);border-color:#91a6c5}
+.wish span{display:block;color:#91a6c5;font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:12px}
+.wish em{font-family:Georgia,serif;font-size:16px;font-style:normal;line-height:1.6;display:block}
+.letter{margin-top:32px;padding:clamp(24px,5vw,48px);background:#e8edf5;color:#1a2a46;border-radius:4px;box-shadow:0 18px 60px rgba(0,0,0,.18);position:relative}
 .letter:before{content:"";position:absolute;inset:9px;border:1px solid rgba(26,42,70,.16);pointer-events:none}
 .letter .to{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#60718d}
-.letter h3{font:italic 30px Georgia,serif;margin:18px 0}
-.letter p{font-family:Georgia,serif;font-size:16px;line-height:1.9}
-.signature{text-align:right;font-family:Georgia,serif;font-style:italic;margin-top:25px}
-.music-box{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 19px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.03)}
-.music-box strong{display:block;font-family:Georgia,serif;font-weight:400}
-.music-box small{color:#aab8ce;font-size:11px}
-.music-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
-input[type=file]{display:none}
-.music-label{font-size:11px;color:#b8c8df;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.letter h3{font:italic 28px Georgia,serif;margin:18px 0}
+.letter p{font-family:Georgia,serif;font-size:15.5px;line-height:1.85;margin-bottom:16px}
+.signature{text-align:right;font-family:Georgia,serif;font-style:italic;margin-top:25px;font-size:16px}
 .final{text-align:center;padding:120px 0 130px}
-.final h2{font-size:clamp(38px,7vw,65px)}
-.final p{max-width:480px;margin:20px auto 30px;color:#bac7d9;font-family:Georgia,serif;font-size:17px}
+.final h2{font-size:clamp(38px,7vw,65px);margin-bottom:14px}
+.final p{max-width:480px;margin:0 auto 28px;color:#bac7d9;font-family:Georgia,serif;font-size:17px}
 footer{text-align:center;padding:22px;color:#71829e;font-size:10px;letter-spacing:.12em;border-top:1px solid var(--line)}
 .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#e8edf5;color:#182946;padding:12px 18px;border-radius:30px;font-size:12px;opacity:0;pointer-events:none;transition:.3s;z-index:20}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:650px){.nav-links{gap:10px;font-size:9px}.nav-links a:nth-child(2){display:none}.grid,.wishes{grid-template-columns:1fr}.memory{min-height:135px}.hero{min-height:82vh}.music-box{align-items:flex-start;flex-direction:column}.music-actions{justify-content:flex-start}}
+@media(max-width:720px){.grid,.wishes{grid-template-columns:1fr}.nav-links{gap:10px;font-size:9px}.nav-links a:nth-child(2){display:none}.hero{min-height:82vh}}
 </style>
 </head>
 <body>
 <nav><div class="wrap nav-inner">
-  <div class="brand">A LITTLE NEW YEAR NOTE</div>
-  <div class="nav-links"><a href="#chapter">chapter</a><a href="#archive">archive</a><a href="#letter">letter</a></div>
+  <div class="brand">NEW YEAR, WITH YOU</div>
+  <div class="nav-links"><a href="#chapter">chapter</a><a href="#memories">memories</a><a href="#letter">letter</a></div>
 </div></nav>
 
 <header class="hero wrap">
   <div>
     <div class="eyebrow"><span class="star">✦</span> a little something for you <span class="star s2">✧</span></div>
-    <h1>Another year,<br><i>with you.</i></h1>
-    <p>For my favorite person, <span class="serif">pacar.</span><br>A small corner of the internet to welcome a brand-new chapter.</p>
-    <a class="btn" href="#chapter">Open your little surprise <span>↘</span></a>
+    <h1>New Year,<br><i>with you.</i></h1>
+    <p>for my favorite person, <span class="serif">kala.</span></p>
+    <a class="btn" href="#chapter">Buka <span>↘</span></a>
   </div>
   <div class="scroll-hint">scroll slowly · there's more below</div>
 </header>
@@ -91,102 +81,75 @@ footer{text-align:center;padding:22px;color:#71829e;font-size:10px;letter-spacin
 <main>
 <section id="chapter"><div class="wrap">
   <div class="section-no">01 / a new chapter</div>
-  <h2>Time moves, but<br>some things stay.</h2>
-  <p class="lead">The calendar gets a fresh page. Here's to filling it with gentle days, unexpected laughter, and moments worth remembering.</p>
+  <h2>A brand new chapter.</h2>
   <div class="year-card">
     <div class="eyebrow">a brand new beginning</div>
     <div class="year">2027</div>
     <p>365 little chances to find something good.</p>
-    <button class="btn" id="wishButton">A wish for you ✧</button>
-    <div class="wish-output" id="wishOutput">Tap the button. I saved a few wishes here for you.</div>
   </div>
 </div></section>
 
-<section id="archive"><div class="wrap">
-  <div class="section-no">02 / our little archive</div>
-  <h2>Small things,<br>kept close.</h2>
-  <p class="lead">A tiny collection of the things that make this year ours. Tap each card to open a note.</p>
+<section id="memories"><div class="wrap">
+  <div class="section-no">02 / our little memories</div>
+  <h2>Our little memories.</h2>
   <div class="grid">
-    <button class="memory" data-note="The ordinary conversations that somehow become the best part of the day."><span class="symbol">☾</span><strong>Little conversations</strong><small>the everyday kind</small></button>
-    <button class="memory" data-note="The silly jokes, random stories, and moments that make us laugh for no reason."><span class="symbol">✧</span><strong>Random laughter</strong><small>the unserious archive</small></button>
-    <button class="memory" data-note="Every small effort matters. Thank you for showing up in the ways you can."><span class="symbol">♡</span><strong>Quiet little efforts</strong><small>never unnoticed</small></button>
+    <!-- FOTO 1: Ganti src="foto1.jpg" dengan nama file foto asli kamu di GitHub -->
+    <div class="photo-card">
+      <img src="foto1.jpg" alt="Memory 1">
+      <p class="photo-caption">aku suka bgt baca ulang ini. rasanya kaya lagi ngulang waktu di mana kamu lagi confess ke aku</p>
+    </div>
+
+    <!-- FOTO 2: Ganti src="foto2.jpg" dengan nama file foto asli kamu di GitHub -->
+    <div class="photo-card">
+      <img src="foto2.jpg" alt="Memory 2">
+      <p class="photo-caption">ini waktu kamu lagi tenangin aku. aku suka sekali sama cara kamu tenangin aku</p>
+    </div>
+
+    <!-- FOTO 3: Ganti src="foto3.jpg" dengan nama file foto asli kamu di GitHub -->
+    <div class="photo-card">
+      <img src="foto3.jpg" alt="Memory 3">
+      <p class="photo-caption">aku suka waktu kamu tanya keadaan aku. tapi yg paling penting, aku suka semua cara kamu komunikasi sm aku</p>
+    </div>
   </div>
-  <div class="memory-detail" id="memoryDetail">Choose one of the cards above to reveal its little note.</div>
-  <p class="lead" style="margin-top:22px;font-size:12px">You can replace these cards with your own photos and memories when you customize the page.</p>
 </div></section>
 
 <section id="wishes"><div class="wrap">
-  <div class="section-no">03 / for you, always</div>
-  <h2>Things I hope<br>this year brings you.</h2>
-  <p class="lead">Three tiny wishes. Open whichever one you need today.</p>
+  <div class="section-no">03 / wishes for you</div>
+  <h2>Wishes for you.</h2>
   <div class="wishes">
-    <button class="wish"><span>01 · for your days</span><em>May you find happiness in the little things.</em></button>
-    <button class="wish"><span>02 · for your heart</span><em>May you feel loved, understood, and appreciated.</em></button>
-    <button class="wish"><span>03 · for your dreams</span><em>May good things meet you along the way.</em></button>
+    <button class="wish"><span>01</span><em>semoga tahun ini kala bahagia terus</em></button>
+    <button class="wish"><span>02</span><em>aku harap kala dikelilingi banyak orang baik</em></button>
+    <button class="wish"><span>03</span><em>semoga semua yang kala mau di tahun 2026, terwujud di tahun baru ini</em></button>
+    <button class="wish"><span>04</span><em>semoga kala tetep betah sama deon:></em></button>
   </div>
 </div></section>
 
 <section id="letter"><div class="wrap">
   <div class="section-no">04 / a letter for you</div>
-  <h2>Before we begin<br>another chapter...</h2>
-  <p class="lead">A little note, written just for you.</p>
+  <h2>A letter for you.</h2>
   <article class="letter">
-    <div class="to">to: my pacar</div>
-    <h3>Happy New Year, pacar.</h3>
-    <p>Terima kasih sudah menjadi bagian dari hari-hariku. Terima kasih untuk cerita-cerita kecil, tawa, perhatian, dan semua hal sederhana yang mungkin terlihat biasa, tetapi berarti buat aku.</p>
-    <p>Di tahun yang baru ini, aku berharap semoga banyak hal baik datang menghampiri kamu. Semoga kamu selalu punya alasan untuk tersenyum, diberi kemudahan dalam hal-hal yang sedang kamu usahakan, dan tetap dikelilingi orang-orang yang menyayangimu.</p>
-    <p>Aku nggak tahu semua hal yang akan kita temui nanti, tapi aku berharap kita bisa terus membuat kenangan baik, saling mendukung, dan menikmati perjalanan ini pelan-pelan.</p>
-    <p>Have a lovely year, pacar. You deserve good things.</p>
-    <div class="signature">with love, always ♡</div>
+    <div class="to">to: kala</div>
+    <h3>HAY HAYY PACARRR<br>HAPPY NEW YEAR🎉💐💗</h3>
+    <p>ow ow ow bener bener ngga kerasa bgt udah ganti tahun lagi;( tapi aku senang sekalii pacar. aku seneng bisa lewatin taun 2026 ini bareng kamu meskipun kamu dateng nya di akhir, tapi aku bersyukur bgt ada kamu yg nemenin aku di akhir tahun 2026 ini dan di awal tahun 2027 ini.</p>
+    <p>terimakasih banyak pacar, terimakasih sudah hadir di hidup aku. terimakasih sudah mau nemenin aku di akhir tahun ini. terimakasih sudah mau awalin tahun baru ini sama aku. terimakasih buat semuaaaaaa muanyaaaa yg sudah kamu kasih ke aku.</p>
+    <p>di 2027 ini banyak sekali harapan aku pacar. aku berharap senyum kamu ga pernah hilang sedikitpun. aku jg berharap di tahun ini hubungan kita selalu berjalan lancar. aku harap kita tetep terus saling ngerti. dan semoga makin banyak momen yg kita bikin di tahun baru ini.</p>
+    <p>ku sayang kamu pacar, tolong tetap di sini terusa yya! :&gt;</p>
+    <div class="signature">— deon ♡</div>
   </article>
-</div></section>
-
-<section><div class="wrap">
-  <div class="section-no">05 / a little soundtrack</div>
-  <h2>Let this moment<br>have a melody.</h2>
-  <p class="lead">Tambahkan file piano instrumental milikmu untuk menemani halaman ini. Musik hanya diputar setelah kamu menekan tombol play.</p>
-  <div class="music-box">
-    <div><strong>Midnight piano</strong><small id="musicStatus">No audio selected · choose an audio file</small></div>
-    <div class="music-actions">
-      <label class="music-label" for="audioFile">Choose audio</label>
-      <input id="audioFile" type="file" accept="audio/*">
-      <button class="btn" id="playButton">Play ♫</button>
-    </div>
-  </div>
-  <audio id="audio" loop></audio>
 </div></section>
 
 <section class="final"><div class="wrap">
   <div class="eyebrow"><span class="star">✦</span> end of this little note <span class="star s3">✦</span></div>
-  <h2>Here's to us,<br><i>and all that's ahead.</i></h2>
-  <p>Whatever this new year holds, I hope it has plenty of soft days and happy surprises waiting for you.</p>
-  <div class="serif" style="color:#9fb4d2;font-size:20px">Happy New Year, pacar. ♡</div>
+  <h2>Welcome to 2027.</h2>
+  <p>hopefully this will be a good start for you</p>
+  <div class="serif" style="color:#9fb4d2;font-size:20px">Happy New Year, kala. ♡</div>
   <a class="btn" href="#" style="margin-top:30px" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Back to the beginning ↑</a>
 </div></section>
 </main>
 <footer>MADE WITH LOVE · A NEW CHAPTER BEGINS</footer>
-<div class="toast" id="toast">A little wish, just for you ✦</div>
+<div class="toast" id="toast"></div>
 
 <script>
-const wishes=[
-  "I hope this year is gentle with you, even on the difficult days.",
-  "I hope you get closer to the things you've been wishing for.",
-  "I hope you never run out of reasons to smile.",
-  "I hope you feel proud of how far you've come.",
-  "I hope this year gives you more beautiful memories than you expect."
-];
-const wishButton=document.getElementById('wishButton');
-wishButton.addEventListener('click',()=>{
-  const output=document.getElementById('wishOutput');
-  const next=wishes[Math.floor(Math.random()*wishes.length)];
-  output.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'translateY(0)'}],{duration:350});
-  output.textContent=next;
-});
-document.querySelectorAll('.memory').forEach(card=>{
-  card.addEventListener('click',()=>{
-    document.getElementById('memoryDetail').textContent=card.dataset.note;
-  });
-});
 document.querySelectorAll('.wish').forEach(card=>{
   card.addEventListener('click',()=>{
     const toast=document.getElementById('toast');
@@ -195,24 +158,6 @@ document.querySelectorAll('.wish').forEach(card=>{
     clearTimeout(window.toastTimer);
     window.toastTimer=setTimeout(()=>toast.classList.remove('show'),2600);
   });
-});
-const audio=document.getElementById('audio');
-const audioFile=document.getElementById('audioFile');
-const playButton=document.getElementById('playButton');
-const musicStatus=document.getElementById('musicStatus');
-audioFile.addEventListener('change',()=>{
-  const file=audioFile.files[0];
-  if(!file)return;
-  audio.src=URL.createObjectURL(file);
-  musicStatus.textContent=file.name;
-  playButton.textContent='Play ♫';
-});
-playButton.addEventListener('click',async()=>{
-  if(!audio.src){musicStatus.textContent='Choose an audio file first.';return;}
-  if(audio.paused){
-    try{await audio.play();playButton.textContent='Pause Ⅱ';}
-    catch(e){musicStatus.textContent='Audio could not be played. Try another file.';}
-  }else{audio.pause();playButton.textContent='Play ♫';}
 });
 </script>
 </body>
